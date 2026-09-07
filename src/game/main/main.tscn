@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cxtqwdbbje1b8"]
+
+[ext_resource type="Script" uid="uid://dwk17umkxk55e" path="res://game/main/ScreenView.cs" id="1_psm6y"]
+[ext_resource type="Texture2D" uid="uid://bepou80cbj7df" path="res://assets/double m.jpg" id="2_yil3p"]
+[ext_resource type="PackedScene" uid="uid://gr6vgt0w1mlr" path="res://game/world/world.tscn" id="3_yil3p"]
+
+[node name="Main" type="Node2D" unique_id=743601974]
+
+[node name="double m" type="Camera2D" parent="." unique_id=1086299928]
+script = ExtResource("1_psm6y")
+
+[node name="mei" type="Sprite2D" parent="." unique_id=1640262174]
+position = Vector2(5.0000153, 0)
+scale = Vector2(0.31360543, 0.31360543)
+texture = ExtResource("2_yil3p")
+
+[node name="World" parent="." unique_id=1642380845 instance=ExtResource("3_yil3p")]

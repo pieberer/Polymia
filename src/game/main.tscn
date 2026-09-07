@@ -1,7 +1,0 @@
-[gd_scene format=3 uid="uid://cxtqwdbbje1b8"]
-
-[node name="Node2D" type="Node2D" unique_id=743601974]
-
-[node name="ScreenView" type="Camera2D" parent="." unique_id=1086299928]
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=530656110]
