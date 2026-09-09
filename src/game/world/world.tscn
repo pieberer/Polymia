@@ -1,5 +1,14 @@
-[gd_scene format=3 uid="uid://gr6vgt0w1mlr"]
+[gd_scene format=3 uid="uid://dbqpb73rkks64"]
 
-[node name="World" type="Node2D" unique_id=1642380845]
+[ext_resource type="Script" uid="uid://drcsnol0x5ek3" path="res://game/world/World.cs" id="1_ufdhy"]
+[ext_resource type="Script" uid="uid://fcap7cqwbu0j" path="res://game/world/GridRender.cs" id="2_ufdhy"]
+[ext_resource type="Script" uid="uid://bhag1wrp4dd5d" path="res://game/world/TileRender.cs" id="3_k7f6b"]
 
-[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1283402743]
+[node name="World" type="Node2D" unique_id=658604825]
+script = ExtResource("1_ufdhy")
+
+[node name="GridRender" type="Node2D" parent="." unique_id=69467065]
+script = ExtResource("2_ufdhy")
+
+[node name="TileRender" type="Node2D" parent="." unique_id=2097204023]
+script = ExtResource("3_k7f6b")
