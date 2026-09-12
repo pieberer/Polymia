@@ -7,13 +7,7 @@ public partial class World : Node2D
 	{
 	}
 
-	public override void _Process(double delta)
+	public override void _PhysicsProcess(double delta)
 	{
-		QueueRedraw();
-	}
-
-	public override void _Draw()
-	{
-		
 	}
 }

@@ -10,7 +10,8 @@
 script = ExtResource("1_psm6y")
 
 [node name="mei" type="Sprite2D" parent="." unique_id=1640262174]
-position = Vector2(-506, 2)
+modulate = Color(1, 1, 1, 0.29411766)
+position = Vector2(-288.99997, 8)
 scale = Vector2(0.31360543, 0.31360543)
 texture = ExtResource("2_yil3p")
 

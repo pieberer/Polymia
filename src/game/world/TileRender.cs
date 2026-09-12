@@ -9,6 +9,6 @@ public partial class TileRender : Node2D
 	}
 	public override void _Draw()
 	{
-		DrawRect(new Rect2(0f,0f,100f,100f), new Color(0f,0f,0f,0.5f));
+		DrawRect(new Rect2(0f,0f,32f,32f), new Color(0f,0f,0f,0.5f));
 	}
 }
