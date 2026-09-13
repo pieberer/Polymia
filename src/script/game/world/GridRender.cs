@@ -12,8 +12,8 @@ public partial class GridRender : Node2D
 	[Export] private float LineThickness = 1f;
 	[Export] private Color LineColor = new Color(255f,255f,255f,0.5f);
 
-	[Export] private int GridWidth = 16;
-	[Export] private int CellWidth = 32;
+	[Export] public int GridWidth = 16;
+	[Export] public int CellWidth = 32;
 
 	public override void _Draw()
 	{
@@ -32,15 +32,15 @@ public partial class GridRender : Node2D
 		for (int i = 0; i <= GridWidth; i++) { // this is the hotizontla liens
 			y = i * CellWidth;
 			DrawLine(new Vector2(0f, y * direction.Y),
-					new Vector2(CellWidth * GridWidth * direction.X, y * direction.Y),
-					LineColor, LineThickness);
+				new Vector2(CellWidth * GridWidth * direction.X, y * direction.Y),
+				LineColor, LineThickness);
 		}
 
 		for (int i = 0; i <= GridWidth; i++) { // ts is the vetical line
 			x = i * CellWidth;
 			DrawLine(new Vector2(x * direction.X, 0f),
-					new Vector2(x * direction.X, CellWidth * GridWidth * direction.Y),
-					LineColor, LineThickness);
+				new Vector2(x * direction.X, CellWidth * GridWidth * direction.Y),
+				LineColor, LineThickness);
 		}
 	}
 }
