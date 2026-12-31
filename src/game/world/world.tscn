@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://dbqpb73rkks64"]
 
-[ext_resource type="Script" uid="uid://fcap7cqwbu0j" path="res://script/game/world/GridRender.cs" id="2_ufdhy"]
-[ext_resource type="Script" uid="uid://ptyga5kvvq2w" path="res://script/game/world/InputHandler.cs" id="3_4adp2"]
-[ext_resource type="Script" uid="uid://bhag1wrp4dd5d" path="res://script/game/world/TileRender.cs" id="3_k7f6b"]
+[ext_resource type="Script" uid="uid://b8xe70br3d1" path="res://script/Game/World/World.cs" id="1_4adp2"]
+[ext_resource type="Script" uid="uid://fcap7cqwbu0j" path="res://script/Game/World/GridRender.cs" id="2_ufdhy"]
+[ext_resource type="Script" uid="uid://ptyga5kvvq2w" path="res://script/Game/World/InputHandler.cs" id="3_4adp2"]
+[ext_resource type="Script" uid="uid://bhag1wrp4dd5d" path="res://script/Game/World/TileRender.cs" id="3_k7f6b"]
 
 [node name="World" type="Node2D" unique_id=658604825]
+script = ExtResource("1_4adp2")
 
 [node name="GridRender" type="Node2D" parent="." unique_id=69467065]
 script = ExtResource("2_ufdhy")

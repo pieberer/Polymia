@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cxtqwdbbje1b8"]
 
-[ext_resource type="Script" uid="uid://dwk17umkxk55e" path="res://script/game/ScreenView.cs" id="1_psm6y"]
+[ext_resource type="Script" uid="uid://dwk17umkxk55e" path="res://script/Game/ScreenView.cs" id="1_psm6y"]
 [ext_resource type="Texture2D" uid="uid://bepou80cbj7df" path="res://assets/double m.jpg" id="2_yil3p"]
 [ext_resource type="PackedScene" uid="uid://dbqpb73rkks64" path="res://game/world/world.tscn" id="3_yil3p"]
 
